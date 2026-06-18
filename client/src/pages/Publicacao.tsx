@@ -214,7 +214,7 @@ function FormPublicacao({ jogo, onBack }: { jogo: Jogo; onBack: () => void }) {
   const [rating, setRating] = useState(0);
   const [submitting, setSubmitting] = useState(false);
   const [isEditing, setIsEditing] = useState(false);
-  const [setLoadingExisting] = useState(true);
+  const [, setLoadingExisting] = useState(true);
 
   useEffect(() => {
     if (!token) { setLoadingExisting(false); return; }
